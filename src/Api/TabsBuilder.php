@@ -43,7 +43,7 @@ class TabsBuilder
                 $config = GridFieldConfig_RecordEditor::create($itemsPerPage);
             }
 
-            if (! (isset($item['AllowAddNew']) && $item['AllowAddNew'])) {
+            if (!isset($item['AllowAddNew']) || !$item['AllowAddNew']) {
                 $config->removeComponentsByType(GridFieldAddNewButton::class);
             }
 
